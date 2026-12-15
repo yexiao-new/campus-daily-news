@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "url": "https://www.cau.edu.cn/tzgg/6065c327d63245a986fb3e1d62d7d6af.htm",
+   "title": "畜禽发育专题 | 新一代单细胞组学测序技术",
+   "summary": "",
+   "source_id": "cau_tzgg",
+   "source_name": "中国农大 · 通知公告",
+   "published_at": "2026-12-15",
+   "day": "2026-12-15",
+   "first_seen": "2026-12-15 15:35:02"
+  },
+  {
    "url": "https://www.cau.edu.cn/tzgg/0792023a18614552b9d57b5705bd42dc.htm",
    "title": "中国农业大学西校区商业街服务用房招租结果公示",
    "summary": "一、招租项目编号： BMCC-ZC26-1794 二、项目名称： 中国农业大学西校区商业街服务用房招租项目 X108、X109、X110、X111、X114 北京博雅信诚商贸有限公司 自本公告发布之日起1个工作日。 六、凡对本次公告内容提出询问，请按以下方式联系。 1. 招租代理机构名称：北京明德致信咨询有限公司 联系",
@@ -3032,6 +3042,13 @@
   }
  ],
  "digests": [
+  {
+   "day": "2026-12-15",
+   "filename": "files/digest-2026-12-15.docx",
+   "item_count": 1,
+   "created_at": "2026-12-15 15:35:02",
+   "fingerprint": "5190bbea8d9fef81"
+  },
   {
    "day": "2026-12-14",
    "filename": "files/digest-2026-12-14.docx",
